@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — Kingdom Of Law</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #C9A84C;
+      --gold-light: #e0c068;
+      --bg: #1a1a2e;
+      --bg-card: #16213e;
+      --bg-section: #0f3460;
+      --text: #e0e0e0;
+      --text-muted: #9a9ab0;
+      --border: rgba(201,168,76,0.2);
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+
+    body.ar { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; }
+
+    header {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .logo-text {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .lang-btn {
+      background: var(--bg-section);
+      color: var(--gold);
+      border: 1px solid var(--border);
+      padding: 8px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover { background: var(--gold); color: var(--bg); }
+
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .last-updated {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: '';
+      width: 3px;
+      height: 16px;
+      background: var(--gold);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p { color: var(--text); font-size: 14px; margin-bottom: 8px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { padding-left: 20px; margin-top: 4px; }
+    body.ar ul { padding-left: 0; padding-right: 20px; }
+    li { font-size: 14px; color: var(--text); margin-bottom: 4px; }
+
+    .highlight {
+      background: rgba(201,168,76,0.08);
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .warning {
+      background: rgba(220, 80, 80, 0.08);
+      border: 1px solid rgba(220, 80, 80, 0.25);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 14px;
+      margin-top: 8px;
+      color: #f0a0a0;
+    }
+
+    .contact-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-link:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--text-muted);
+      font-size: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a { color: var(--gold); text-decoration: none; }
+
+    [data-lang="ar"] { display: none; }
+    body.ar [data-lang="en"] { display: none; }
+    body.ar [data-lang="ar"] { display: block; }
+    body.ar .section-title[data-lang="ar"] { display: flex; }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">⚖️</div>
+    <span class="logo-text">Kingdom Of Law</span>
+  </a>
+  <button class="lang-btn" onclick="toggleLang()" id="langBtn">عربي</button>
+</header>
+
+<main>
+
+  <div data-lang="en">
+    <h1 class="page-title">Terms of Use</h1>
+    <p class="last-updated">Kingdom Of Law &nbsp;·&nbsp; Last updated: June 2026</p>
+  </div>
+
+  <div data-lang="ar">
+    <h1 class="page-title">شروط الاستخدام</h1>
+    <p class="last-updated">مملكة القانون &nbsp;·&nbsp; آخر تحديث: يونيو 2026</p>
+  </div>
+
+  <!-- Section 1 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">1. Acceptance of Terms</div>
+    <div class="section-title" data-lang="ar">١. قبول الشروط</div>
+    <p data-lang="en">By downloading or using Kingdom Of Law, you agree to be bound by these Terms of Use. If you do not agree, please do not use the app.</p>
+    <p data-lang="ar">باستخدامك لتطبيق مملكة القانون أو تنزيله، فإنك توافق على الالتزام بشروط الاستخدام هذه. إن لم توافق، يُرجى عدم استخدام التطبيق.</p>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">2. Account Rules</div>
+    <div class="section-title" data-lang="ar">٢. قواعد الحساب</div>
+    <ul>
+      <li data-lang="en">Keep your password confidential at all times</li>
+      <li data-lang="ar">حافظ على سرية كلمة مرورك في جميع الأوقات</li>
+      <li data-lang="en">One account per device only</li>
+      <li data-lang="ar">حساب واحد لكل جهاز فقط</li>
+      <li data-lang="en">Do not share your account credentials with others</li>
+      <li data-lang="ar">لا تشارك بيانات حسابك مع الآخرين</li>
+      <li data-lang="en">You are responsible for all activity under your account</li>
+      <li data-lang="ar">أنت مسؤول عن جميع الأنشطة التي تتم تحت حسابك</li>
+    </ul>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">3. Content Protection</div>
+    <div class="section-title" data-lang="ar">٣. حماية المحتوى</div>
+    <p data-lang="en">All content within the app — including lectures, PDFs, and materials — is owned by <strong>Dr. Mohammed Hussein</strong> and is protected by copyright law.</p>
+    <p data-lang="ar">جميع المحتوى داخل التطبيق — بما في ذلك المحاضرات والملفات والمواد الدراسية — مملوك لـ <strong>د. محمد حسين</strong> ومحمي بموجب قوانين حقوق النشر.</p>
+    <div class="warning">
+      <span data-lang="en">You may NOT record, screenshot, copy, distribute, or sell any content from this app.</span>
+      <span data-lang="ar">يُمنع منعاً باتاً تسجيل أو نسخ أو توزيع أو بيع أي محتوى من هذا التطبيق.</span>
+    </div>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">4. Subscriptions</div>
+    <div class="section-title" data-lang="ar">٤. الاشتراكات</div>
+    <ul>
+      <li data-lang="en">Access to content requires a valid active subscription</li>
+      <li data-lang="ar">الوصول للمحتوى يتطلب اشتراكاً سارياً ونشطاً</li>
+      <li data-lang="en">Subscriptions are activated by the platform administrator</li>
+      <li data-lang="ar">تُفعَّل الاشتراكات من قِبل مسؤول المنصة</li>
+      <li data-lang="en">Subscription fees are non-refundable</li>
+      <li data-lang="ar">رسوم الاشتراك غير قابلة للاسترداد</li>
+    </ul>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">5. Prohibited Actions</div>
+    <div class="section-title" data-lang="ar">٥. الأفعال المحظورة</div>
+    <ul>
+      <li data-lang="en">Attempting to bypass or circumvent security measures</li>
+      <li data-lang="ar">محاولة تجاوز أو التحايل على إجراءات الأمان</li>
+      <li data-lang="en">Accessing content without a valid subscription</li>
+      <li data-lang="ar">الوصول للمحتوى بدون اشتراك ساري</li>
+      <li data-lang="en">Using the app for any illegal purposes</li>
+      <li data-lang="ar">استخدام التطبيق لأغراض غير قانونية</li>
+      <li data-lang="en">Sharing, selling, or redistributing platform content</li>
+      <li data-lang="ar">مشاركة أو بيع أو إعادة توزيع محتوى المنصة</li>
+      <li data-lang="en">Creating multiple accounts to bypass restrictions</li>
+      <li data-lang="ar">إنشاء حسابات متعددة للتحايل على القيود</li>
+    </ul>
+  </div>
+
+  <!-- Section 6 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">6. Account Termination</div>
+    <div class="section-title" data-lang="ar">٦. إنهاء الحساب</div>
+    <p data-lang="en">We reserve the right to suspend or terminate accounts that violate these terms without prior notice. No refund will be issued in such cases.</p>
+    <p data-lang="ar">نحتفظ بالحق في تعليق أو إنهاء الحسابات التي تنتهك هذه الشروط دون إشعار مسبق. لن يتم استرداد أي رسوم في مثل هذه الحالات.</p>
+  </div>
+
+  <!-- Section 7 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">7. Disclaimer</div>
+    <div class="section-title" data-lang="ar">٧. إخلاء المسؤولية</div>
+    <p data-lang="en">All content provided through Kingdom Of Law is for <strong>educational purposes only</strong> and does not constitute legal advice. Always consult a qualified legal professional for specific legal matters.</p>
+    <p data-lang="ar">جميع المحتوى المقدَّم عبر مملكة القانون هو لـ <strong>أغراض تعليمية فقط</strong> ولا يُعدّ استشارة قانونية. يُرجى دائماً التواصل مع محامٍ مؤهل في الشؤون القانونية المحددة.</p>
+  </div>
+
+  <!-- Section 8 -->
+  <div class="section">
+    <div class="section-title" data-lang="en">8. Contact Us</div>
+    <div class="section-title" data-lang="ar">٨. التواصل معنا</div>
+    <p data-lang="en">For any questions regarding these terms:</p>
+    <p data-lang="ar">لأي استفسارات حول هذه الشروط:</p>
+    <div class="highlight" style="margin-top:8px;">
+      <a href="mailto:kingdomoflaw6@gmail.com" class="contact-link">kingdomoflaw6@gmail.com</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p data-lang="en">© 2026 Kingdom Of Law · <a href="privacy.html">Privacy Policy</a> · <a href="index.html">Home</a></p>
+  <p data-lang="ar">© 2026 مملكة القانون · <a href="privacy.html">سياسة الخصوصية</a> · <a href="index.html">الرئيسية</a></p>
+</footer>
+
+<script>
+  function toggleLang() {
+    const body = document.body;
+    const btn = document.getElementById('langBtn');
+    if (body.classList.contains('ar')) {
+      body.classList.remove('ar');
+      body.setAttribute('dir', 'ltr');
+      body.setAttribute('lang', 'en');
+      btn.textContent = 'عربي';
+    } else {
+      body.classList.add('ar');
+      body.setAttribute('dir', 'rtl');
+      body.setAttribute('lang', 'ar');
+      btn.textContent = 'English';
+    }
+  }
+</script>
+</body>
+</html>
